@@ -14,6 +14,13 @@
       "sizeBytes": 613905,
       "sha256": "3e196f973a1eacd2c6e68e998b56390d0795e9277dfebaeb148b4a69e6ab03b9",
       "url": "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/dist/lione-boss-v1.zip"
+    },
+    {
+      "id": "noct-moonlibrary",
+      "version": 1,
+      "sizeBytes": 158366,
+      "sha256": "3e81824c6c4eff9ca902294ab3c1dde41f71a9990e7f794c089c6951b29d9e3d",
+      "url": "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/dist/noct-moonlibrary-v1.zip"
     }
   ]
 }
