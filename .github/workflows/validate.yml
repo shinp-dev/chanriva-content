@@ -22,6 +22,8 @@ jobs:
       - run: python scripts/opponents.py build
       - run: python scripts/opponents.py validate
       - run: python -m unittest discover -s scripts -p 'test_opponents.py'
+      - run: python scripts/photobook.py
+      - run: python -m unittest discover -s scripts -p 'test_photobook.py'
       - name: Publish generated index and packs
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: |

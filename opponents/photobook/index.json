@@ -1,6 +1,8 @@
 {
   "schemaVersion": 1,
   "covers": {
+    "animal": "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/covers/animal-v1.webp",
+    "lione-boss": "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/covers/lione-boss-v1.webp",
     "noct-moonlibrary": "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/covers/noct-moonlibrary-v1.webp"
   }
 }

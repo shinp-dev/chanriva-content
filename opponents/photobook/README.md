@@ -16,4 +16,4 @@ python scripts/photobook.py
 python -m unittest discover -s scripts -p test_photobook.py
 ```
 
-初期カバーは生成画像です。動物の実在の撮影記録ではありません。
+初期3点のカバーは生成画像です。動物の実在の撮影記録ではありません。
