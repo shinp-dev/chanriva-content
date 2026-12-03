@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "noct-moonlibrary",
+  "version": 1,
+  "title": {
+    "en": "The Moonlit Library",
+    "ja": "月灯りの書庫"
+  },
+  "description": {
+    "en": "Steady at the start, inventive in the middle, and precise when the board fills.",
+    "ja": "序盤は堅実、中盤は型破り。盤面が埋まると一手の精度が上がる。"
+  },
+  "banner": "assets/banner.webp",
+  "home": {
+    "section": "CHALLENGES",
+    "style": "COMPACT",
+    "order": 10
+  },
+  "players": [
+    {
+      "id": "noct",
+      "name": {
+        "en": "Noct, the Night Librarian",
+        "ja": "月番フクロウのノクト"
+      },
+      "order": 1,
+      "requires": [],
+      "portrait": "assets/noct-normal.webp",
+      "winImage": "assets/noct-win.webp",
+      "loseImage": "assets/noct-lose.webp",
+      "unlockCelebration": "NORMAL",
+      "ai": {
+        "edaxLevel": 2,
+        "personality": "NATURAL",
+        "moves": {
+          "openingWeights": [
+            0.72,
+            0.2,
+            0.08,
+            0,
+            0,
+            0
+          ],
+          "midgameWeights": [
+            0.38,
+            0.27,
+            0.17,
+            0.1,
+            0.05,
+            0.03
+          ],
+          "endgameWeights": [
+            0.9,
+            0.08,
+            0.02,
+            0,
+            0,
+            0
+          ],
+          "openingMaxScoreLoss": 4,
+          "endgameMaxScoreLoss": 2,
+          "midgamePly": 20,
+          "endgamePly": 46
+        },
+        "think": {
+          "baseMs": 300,
+          "forcedMoveMs": 100,
+          "ambiguousGapThreshold": 3,
+          "ambiguousBonusMs": 120,
+          "riskyBestScoreThreshold": 1,
+          "riskyChoiceBonusMs": 100,
+          "allNegativeBonusMs": 170,
+          "manyMovesThreshold": 8,
+          "manyMovesBonusMs": 60,
+          "nonBestChoiceBonusMs": 80,
+          "endgameStartPly": 46,
+          "endgameBonusMs": 200,
+          "minMs": 90,
+          "maxMs": 850
+        },
+        "tension": {
+          "ambiguousGapThreshold": 3,
+          "riskyBestScoreThreshold": 1,
+          "lowMobilityThreshold": 3,
+          "endgameStartPly": 46,
+          "tenseScore": 2,
+          "criticalScore": 4
+        }
+      }
+    }
+  ]
+}
