@@ -17,3 +17,27 @@ python -m unittest discover -s scripts -p test_photobook.py
 ```
 
 初期3点のカバーは生成画像です。動物の実在の撮影記録ではありません。
+
+## どうぶつ個別の写真（任意）
+
+`animals.json` は、1体ずつ選ぶ「どうぶつ」の写真一覧です。パックのカバー一覧や解放条件、対局用データは変更しません。このファイルがない場合や未掲載のどうぶつでは、アプリが同梱画像などを使います。
+
+- 公開一覧: `https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals.json`
+- キーは `opponents/packs/animal/manifest.json` のプレイヤー ID。各どうぶつに1〜8枚まで、重複のない URL を表示順に並べます。先頭が最初に見える写真です。
+- 配置先は `animals/<player-id>-<slug>-v<N>.webp`。スラッグは半角小文字と数字のまとまりをハイフンでつなぎ、バージョンは1以上。例: `chick-portrait-v1.webp`。
+- カバーと同じく静止 WebP、1 MiB 以下、各辺 2048px 以下。差し替える場合は、同じファイル名を上書きせずバージョンを進めてから一覧を更新します。
+- 生成した写真は、実在の動物の撮影記録ではありません。
+
+```json
+{
+  "schemaVersion": 1,
+  "players": {
+    "chick": [
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/chick-portrait-v1.webp",
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/chick-play-v1.webp"
+    ]
+  }
+}
+```
+
+写真と `animals.json` を同じ PR に入れて、上記の検証コマンドを実行します。写真ファイルの公開は従来のカバーと同じくリポジトリの `main` 経由です。

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "players": {
+    "chick": [
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/chick-portrait-v1.webp",
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/chick-play-v1.webp",
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/chick-evening-v1.webp"
+    ],
+    "rabbit": [
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/rabbit-portrait-v1.webp",
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/rabbit-play-v1.webp",
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/rabbit-evening-v1.webp"
+    ],
+    "koala": [
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/koala-portrait-v1.webp",
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/koala-play-v1.webp",
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/koala-evening-v1.webp"
+    ],
+    "elephant": [
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/elephant-portrait-v1.webp",
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/elephant-play-v1.webp",
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/elephant-evening-v1.webp"
+    ],
+    "wild-chick": [
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/wild-chick-portrait-v1.webp",
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/wild-chick-play-v1.webp",
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/wild-chick-evening-v1.webp"
+    ],
+    "wild-rabbit": [
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/wild-rabbit-portrait-v1.webp",
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/wild-rabbit-play-v1.webp",
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/wild-rabbit-evening-v1.webp"
+    ],
+    "wild-koala": [
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/wild-koala-portrait-v1.webp",
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/wild-koala-play-v1.webp",
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/wild-koala-evening-v1.webp"
+    ],
+    "wild-elephant": [
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/wild-elephant-portrait-v1.webp",
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/wild-elephant-play-v1.webp",
+      "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/animals/wild-elephant-evening-v1.webp"
+    ]
+  }
+}
