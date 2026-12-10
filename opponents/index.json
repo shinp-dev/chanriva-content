@@ -21,6 +21,13 @@
       "sizeBytes": 158366,
       "sha256": "3e81824c6c4eff9ca902294ab3c1dde41f71a9990e7f794c089c6951b29d9e3d",
       "url": "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/dist/noct-moonlibrary-v1.zip"
+    },
+    {
+      "id": "river-mist-ferry",
+      "version": 1,
+      "sizeBytes": 241775,
+      "sha256": "da267742ecff95c1b85bacf90127459a3019ec3df55fd1e228c91c0c078ecc8d",
+      "url": "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/dist/river-mist-ferry-v1.zip"
     }
   ]
 }
