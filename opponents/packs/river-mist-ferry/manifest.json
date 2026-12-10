@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "river-mist-ferry",
+  "version": 1,
+  "title": {
+    "en": "The River-Mist Ferry",
+    "ja": "川霧の渡し場"
+  },
+  "description": {
+    "en": "A few routes through the opening mist. Once the river narrows, Sui holds a steady line.",
+    "ja": "霧の中の序盤は何通りかの道を選ぶ。中盤からは、狙いを絞って一手ずつ打つ。"
+  },
+  "banner": "assets/banner.webp",
+  "home": {
+    "section": "CHALLENGES",
+    "style": "COMPACT",
+    "order": 20
+  },
+  "players": [
+    {
+      "id": "sui",
+      "name": {
+        "en": "Sui, the River Otter Ferryman",
+        "ja": "渡し守カワウソのスイ"
+      },
+      "order": 1,
+      "requires": [],
+      "portrait": "assets/sui-normal.webp",
+      "winImage": "assets/sui-win.webp",
+      "loseImage": "assets/sui-lose.webp",
+      "unlockCelebration": "NORMAL",
+      "ai": {
+        "edaxLevel": 3,
+        "personality": "NATURAL",
+        "moves": {
+          "openingWeights": [
+            0.48,
+            0.31,
+            0.15,
+            0.06,
+            0,
+            0
+          ],
+          "midgameWeights": [
+            0.89,
+            0.09,
+            0.02,
+            0,
+            0,
+            0
+          ],
+          "endgameWeights": [
+            0.97,
+            0.03,
+            0,
+            0,
+            0,
+            0
+          ],
+          "openingMaxScoreLoss": 5,
+          "endgameMaxScoreLoss": 1,
+          "midgamePly": 17,
+          "endgamePly": 43
+        },
+        "think": {
+          "baseMs": 340,
+          "forcedMoveMs": 100,
+          "ambiguousGapThreshold": 3,
+          "ambiguousBonusMs": 145,
+          "riskyBestScoreThreshold": 1,
+          "riskyChoiceBonusMs": 135,
+          "allNegativeBonusMs": 170,
+          "manyMovesThreshold": 8,
+          "manyMovesBonusMs": 60,
+          "nonBestChoiceBonusMs": 80,
+          "endgameStartPly": 43,
+          "endgameBonusMs": 155,
+          "minMs": 90,
+          "maxMs": 900
+        },
+        "tension": {
+          "ambiguousGapThreshold": 3,
+          "riskyBestScoreThreshold": 1,
+          "lowMobilityThreshold": 3,
+          "endgameStartPly": 43,
+          "tenseScore": 2,
+          "criticalScore": 4
+        }
+      }
+    }
+  ]
+}
