@@ -28,6 +28,13 @@
       "sizeBytes": 241775,
       "sha256": "da267742ecff95c1b85bacf90127459a3019ec3df55fd1e228c91c0c078ecc8d",
       "url": "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/dist/river-mist-ferry-v1.zip"
+    },
+    {
+      "id": "winter-lantern-greenhouse",
+      "version": 1,
+      "sizeBytes": 266110,
+      "sha256": "1c417a3f11d5471788c47c390cf80015e718686d119bac368ab3e5743be3e706",
+      "url": "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/dist/winter-lantern-greenhouse-v1.zip"
     }
   ]
 }
