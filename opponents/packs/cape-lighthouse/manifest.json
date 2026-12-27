@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "cape-lighthouse",
+  "version": 1,
+  "title": {
+    "en": "The Lighthouse on the Cape",
+    "ja": "岬の灯台"
+  },
+  "description": {
+    "en": "Nagi keeps a steady course through the opening, explores alternatives in the middle game, and follows the brightest line home.",
+    "ja": "岬の灯台守ナギは序盤から堅実。中盤では波を読み、終盤は灯火のように迷わず最善手を選ぶ。"
+  },
+  "banner": "assets/banner.webp",
+  "home": {
+    "section": "CHALLENGES",
+    "style": "COMPACT",
+    "order": 40
+  },
+  "players": [
+    {
+      "id": "nagi",
+      "name": {
+        "en": "Nagi, the Seal Lighthouse Keeper",
+        "ja": "灯台守アザラシのナギ"
+      },
+      "order": 1,
+      "requires": [],
+      "portrait": "assets/nagi-normal.webp",
+      "winImage": "assets/nagi-win.webp",
+      "loseImage": "assets/nagi-lose.webp",
+      "unlockCelebration": "NORMAL",
+      "ai": {
+        "edaxLevel": 4,
+        "personality": "NATURAL",
+        "moves": {
+          "openingWeights": [
+            0.9,
+            0.1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "midgameWeights": [
+            0.68,
+            0.22,
+            0.08,
+            0.02,
+            0,
+            0
+          ],
+          "endgameWeights": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "openingMaxScoreLoss": 2,
+          "endgameMaxScoreLoss": 0,
+          "midgamePly": 15,
+          "endgamePly": 36
+        },
+        "think": {
+          "baseMs": 300,
+          "forcedMoveMs": 100,
+          "ambiguousGapThreshold": 3,
+          "ambiguousBonusMs": 200,
+          "riskyBestScoreThreshold": 1,
+          "riskyChoiceBonusMs": 135,
+          "allNegativeBonusMs": 170,
+          "manyMovesThreshold": 8,
+          "manyMovesBonusMs": 115,
+          "nonBestChoiceBonusMs": 80,
+          "endgameStartPly": 36,
+          "endgameBonusMs": 155,
+          "minMs": 90,
+          "maxMs": 900
+        },
+        "tension": {
+          "ambiguousGapThreshold": 3,
+          "riskyBestScoreThreshold": 1,
+          "lowMobilityThreshold": 3,
+          "endgameStartPly": 36,
+          "tenseScore": 2,
+          "criticalScore": 4
+        }
+      }
+    }
+  ]
+}
