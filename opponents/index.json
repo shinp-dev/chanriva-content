@@ -9,6 +9,13 @@
       "url": "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/dist/animal-v1.zip"
     },
     {
+      "id": "cape-lighthouse",
+      "version": 1,
+      "sizeBytes": 262791,
+      "sha256": "39fffdd312dc81da6887bef82549ed3fde56694a0c919e3d1f7981bb810981f2",
+      "url": "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/dist/cape-lighthouse-v1.zip"
+    },
+    {
       "id": "lione-boss",
       "version": 1,
       "sizeBytes": 613905,
