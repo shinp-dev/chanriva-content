@@ -1,75 +1,24 @@
-# chanriva-content
+# ちゃんりばの対戦相手を配信する
 
-ちゃんりば Standard（ちゃんりばガチャ／リバーシ図鑑）向けの公開コンテンツ配信リポジトリです。
+アカウント不要版の「気軽に遊ぶ → 対戦相手のフォトブック」には、対戦相手ごとに1ページが並びます。日常の編集先は [opponents/packs/](opponents/packs/) です。通常の追加・写真変更にアプリの再リリースや公式サイトの更新は不要です。
 
-AI対戦企画の配信は、独立した[Opponent Packs](opponents/README.md)を参照してください。
-カードとは別のindex/schema/ZIPとvalidatorを利用します。
+1. [対戦パックの追加・更新手順](opponents/README.md) に沿って、作業ブランチで `manifest.json` と `assets/` を編集します。
+2. パックを生成・検証し、編集元、新しい ZIP、[対戦相手の一覧](opponents/index.json) を同じ PR に含めます。**承認後に main へ反映すると配信されます。**
+3. アプリのプロセスを起動し直し、フォトブックで相手を選んで対局を確認します。[反映されないときの確認手順](https://github.com/shinp-dev/othello/blob/main/docs/opponent-packs.md#表示されないとき) も参照してください。
 
-## 配信構成
+リアルイベントの編集先は [chanriva-events](https://github.com/shinp-dev/chanriva-events) です。[アプリ本体の運用手順](https://github.com/shinp-dev/othello/blob/main/docs/operations.md) にも両方の入口があります。
 
-- `index.json`: アプリが最初に取得する pack 一覧
-- `packs/<pack-id>/manifest.json`: 編集用 pack メタデータ
-- `packs/<pack-id>/cards.json`: 編集用カードデータ
-- `packs/<pack-id>/assets/`: 任意のカード画像・音声
-- `dist/`: アプリが取得する ZIP pack
-- `schema/`: JSON Schema
-- `scripts/validate.py`: index / pack / ZIP / SHA-256 の整合性検証
+## 旧版との互換性
 
-アプリには最低限の bootstrap データを同梱し、ネットワーク取得に失敗した場合も図鑑・ガチャが使えるようにします。GitHub 側に同じ pack のより大きい `version` がある場合だけ更新します。
+ルートのカード一覧と [旧写真一覧](opponents/photobook/README.md) は当時の対応クライアント向けです。アカウント不要版のフォトブックはこれらを参照しません。[配信チェック](.github/workflows/validate.yml) は互換性維持のため、対戦パックに加えてカードと旧写真一覧も検証します。
 
-## カード画像
+<details>
+<summary>旧版のガチャ・リバーシ図鑑用カードを保守する場合のみ</summary>
 
-`imagePath` は任意です。
+- [index.json](index.json) は旧版のカードパック一覧です。編集元は [packs/](packs/) 内の各 `manifest.json`、`cards.json` と任意の `assets/`、配信物は [dist/](dist/) 内の ZIP です。[スキーマ](schema/) は対戦パックと別です。
+- `schemaVersion` は 1 です。公開済みのカード ID は変更・再利用せず、パックの変更ごとに `version` を上げます。
+- `type` は `trivia`、`book`、`history`、`person`、`collab` の5種類、`rarity` は `common`、`rare`、`special` の3種類です。旧アプリで未対応のカテゴリを追加しないでください。
+- `sourceUrl` と `externalUrl` は HTTPS に限ります。任意の `imagePath` には `assets/` 内の WebP、PNG、JPEG を指定します。画像がない場合は旧アプリがカテゴリの標準アイコンを表示します。
+- リポジトリ直下で `python scripts/build.py`、`python scripts/validate.py` の順に実行し、一覧のサイズと SHA-256 が ZIP に一致することを確認します。
 
-```json
-{
-  "id": "trivia.rules.001",
-  "type": "trivia",
-  "rarity": "common",
-  "title": "先手は黒",
-  "summary": "オセロでは黒が先に打つ。"
-}
-```
-
-個別画像を付ける場合だけ、pack 内の `assets/` を参照します。
-
-```json
-"imagePath": "assets/trivia.rules.001.webp"
-```
-
-画像指定がない場合、アプリはカテゴリ別のデフォルトアイコンを表示します。ガチャのカプセル・ヒビ・割れる演出はアプリ本体の固定素材で、コンテンツ配信からは変更しません。
-
-## カテゴリ仕様
-
-図鑑カードのカテゴリは、現在以下の5種類に固定しています。
-
-- `trivia`: 雑学・豆知識
-- `book`: 書籍
-- `history`: 歴史
-- `person`: 人物
-- `collab`: コラボレーション
-
-`chanriva-content` 側だけで新しいカテゴリを追加することはできません。
-
-アプリ側ではカテゴリごとに、表示名・表示順・デフォルトアイコン・図鑑フィルタ・UI上の扱いを定義しています。そのため、未知の `type` を配信データへ追加しないでください。
-
-新しいカテゴリを追加する場合は、先にちゃんりばアプリを更新して新カテゴリへ対応し、その後に本リポジトリの schema と配信データを更新します。
-
-原則として、既存カテゴリの意味を変更したり、公開済みカテゴリ名を別用途へ再利用したりしません。
-
-## 更新ルール
-
-- `schemaVersion` は現行 `1`
-- card `id` は公開後に変更・再利用しない
-- pack `version` は更新ごとに単調増加
-- `type`: `trivia` / `book` / `history` / `person` / `collab` の5種類固定。新カテゴリはアプリ更新後に追加する
-- `rarity`: `common` / `rare` / `special`
-- `sourceUrl` / `externalUrl` は HTTPS のみ
-- `imagePath` は `assets/` 配下の `.webp` / `.png` / `.jpg` / `.jpeg`
-- `index.json` の `sizeBytes` と `sha256` は `dist/*.zip` と一致させる
-
-PR と push では GitHub Actions が `python scripts/validate.py` を実行します。
-
-## 初期配信データ
-
-現在はアプリ同梱データと同じ trivia / books カタログを version 2 として配置しています。これにより既存 card id と取得済み状態を維持したまま、GitHub 配信経路を検証できます。
+</details>

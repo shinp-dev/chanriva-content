@@ -1,6 +1,6 @@
-# 対戦パック写真集 CMS（v1）
+# 旧版向けの写真一覧（v1）
 
-対戦パックの本体とは独立した、任意の写真カバー一覧です。旧版は従来どおりの対戦パック配信データを使用します。
+アカウント不要版のフォトブックには [対戦パックの画像](../README.md) を使います。このフォルダーの `index.json` と `animals.json` は参照されません。以下は旧写真一覧に対応するクライアントの保守手順です。
 
 - 公開一覧: `https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/index.json`
 - 形式: `{"schemaVersion":1,"covers":{"pack-id":"https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/photobook/covers/pack-id-v1.webp"}}`
