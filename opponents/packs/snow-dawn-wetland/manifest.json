@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "snow-dawn-wetland",
+  "version": 1,
+  "title": {
+    "en": "Snowfield Sunrise",
+    "ja": "雪原の初日の出"
+  },
+  "description": {
+    "en": "Haru explores several opening paths, becomes more precise in the middle game, then follows the strongest move in the final stretch.",
+    "ja": "タンチョウのハルは序盤にいくつかの手を試し、中盤から堅実に。終盤は初日の光を追うように最善手に絞る。"
+  },
+  "banner": "assets/banner.webp",
+  "home": {
+    "section": "CHALLENGES",
+    "style": "COMPACT",
+    "order": 50
+  },
+  "players": [
+    {
+      "id": "haru",
+      "name": {
+        "en": "Haru, the Red-Crowned Crane",
+        "ja": "タンチョウのハル"
+      },
+      "order": 1,
+      "requires": [],
+      "portrait": "assets/haru-normal.webp",
+      "winImage": "assets/haru-win.webp",
+      "loseImage": "assets/haru-lose.webp",
+      "unlockCelebration": "NORMAL",
+      "ai": {
+        "edaxLevel": 3,
+        "personality": "NATURAL",
+        "moves": {
+          "openingWeights": [
+            0.48,
+            0.3,
+            0.15,
+            0.07,
+            0,
+            0
+          ],
+          "midgameWeights": [
+            0.82,
+            0.13,
+            0.05,
+            0,
+            0,
+            0
+          ],
+          "endgameWeights": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "openingMaxScoreLoss": 4,
+          "endgameMaxScoreLoss": 0,
+          "midgamePly": 18,
+          "endgamePly": 34
+        },
+        "think": {
+          "baseMs": 260,
+          "forcedMoveMs": 100,
+          "ambiguousGapThreshold": 3,
+          "ambiguousBonusMs": 200,
+          "riskyBestScoreThreshold": 1,
+          "riskyChoiceBonusMs": 135,
+          "allNegativeBonusMs": 170,
+          "manyMovesThreshold": 8,
+          "manyMovesBonusMs": 115,
+          "nonBestChoiceBonusMs": 80,
+          "endgameStartPly": 34,
+          "endgameBonusMs": 240,
+          "minMs": 90,
+          "maxMs": 900
+        },
+        "tension": {
+          "ambiguousGapThreshold": 3,
+          "riskyBestScoreThreshold": 1,
+          "lowMobilityThreshold": 3,
+          "endgameStartPly": 34,
+          "tenseScore": 2,
+          "criticalScore": 4
+        }
+      }
+    }
+  ]
+}

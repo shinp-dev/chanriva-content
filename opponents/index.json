@@ -37,6 +37,13 @@
       "url": "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/dist/river-mist-ferry-v1.zip"
     },
     {
+      "id": "snow-dawn-wetland",
+      "version": 1,
+      "sizeBytes": 204973,
+      "sha256": "6fe3f44290b0a1118be9f55bac785a3d8b0304b57009ad14893261c281c04d59",
+      "url": "https://raw.githubusercontent.com/shinp-dev/chanriva-content/main/opponents/dist/snow-dawn-wetland-v1.zip"
+    },
+    {
       "id": "winter-lantern-greenhouse",
       "version": 1,
       "sizeBytes": 266110,
